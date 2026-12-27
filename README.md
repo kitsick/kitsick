@@ -1,15 +1,14 @@
-<h1 align="center">Hi, I'm Daksh</h1>
+<h1 align="center">Hi Daksh this side :)</h1>
 
 ## Learning to build things
 
-I'm a first-year CS student (AI/ML). Right now I'm playing around with Python and computer vision, and I'm curious about how operating systems work.
+I'm a student . Right now I'm playing around with Python and computer vision, and I'm curious about how operating systems work.
 
-Currently learning FastAPI.
+Currently trying to get a  good nap
 
 ## Skills
 [![Python](https://skillicons.dev/icons?i=python)](https://www.python.org "Python")
 [![FastAPI](https://skillicons.dev/icons?i=fastapi)](https://fastapi.tiangolo.com "FastAPI")
-[![OpenCV](https://skillicons.dev/icons?i=opencv)](https://opencv.org "OpenCV")
 [![HTML](https://skillicons.dev/icons?i=html)](https://developer.mozilla.org/en-US/docs/Web/HTML "HTML")
 [![CSS](https://skillicons.dev/icons?i=css)](https://developer.mozilla.org/en-US/docs/Web/CSS "CSS")
 [![Linux](https://skillicons.dev/icons?i=linux)](https://www.kernel.org "Linux")
