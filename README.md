@@ -7,7 +7,7 @@ I'm a first-year CS student (AI/ML). Right now I'm playing around with Python an
 Currently learning FastAPI.
 
 ## Skills
-![Skills](https://skillicons.dev/icons?i=python,fastapi,opencv,html)
+![Skills](https://skillicons.dev/icons?i=python,fastapi,opencv,html,linux)
 
 ## Code Editor
-![Editor](https://skillicons.dev/icons?i=vscode)
+![Editor](https://skillicons.dev/icons?i=vscode,vim)
