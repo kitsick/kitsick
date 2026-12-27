@@ -1,16 +1,13 @@
-## Hi there 👋
+<h1 align="center">Hi, I'm Daksh</h1>
 
-<!--
-**kitsick/kitsick** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Learning to build things
 
-Here are some ideas to get you started:
+I'm a first-year CS student (AI/ML). Right now I'm playing around with Python and computer vision, and I'm curious about how operating systems work.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently learning FastAPI.
+
+## Skills
+![Skills](https://skillicons.dev/icons?i=python,fastapi,opencv,html)
+
+## Code Editor
+![Editor](https://skillicons.dev/icons?i=vscode)
